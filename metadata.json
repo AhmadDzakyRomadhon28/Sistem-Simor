@@ -1,0 +1,6 @@
+{
+  "name": "SIMOR Catalog & Logistics Suite",
+  "description": "Interactive product catalog with integrated smart digital payments, secure checkout, and real-time order delivery tracking via the high-fidelity SIMOR admin dashboard of fleets, routes, and performance insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
